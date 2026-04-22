@@ -1,0 +1,1 @@
+rootProject.name = "forge-mixin-mod-1.7.10-template"
